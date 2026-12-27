@@ -1,33 +1,33 @@
-![Header](https://github.com/rencejke/rencejke/blob/main/github-header-image%20(1).png)
+<p>
+  <a href="https://github.com/rencejke">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=rencejke&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99105241%3Fu%3D56241e2e38203545820d81f358735a254e5137a3%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=rencejke&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99105241%3Fu%3D56241e2e38203545820d81f358735a254e5137a3%26v%3D4&amp;mode=light" alt="rencejke — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-###
+<p>
+  <a href="https://github.com/rencejke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=rencejke&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=rencejke&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@rencejke" height="32"></picture></a>
+  <a href="https://github.com/rencejke/React-Netflix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=rencejke&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=React-Netflix&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=rencejke&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=React-Netflix&amp;mode=light" alt="React-Netflix" height="32"></picture></a>
+  <a href="https://github.com/rencejke?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=rencejke&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=rencejke&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rencejke&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rencejke&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=rencejke&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=rencejke&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-###
+<p>
+  <a href="https://github.com/rencejke/React-Netflix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=0&amp;r=React-Netflix&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=0&amp;r=React-Netflix&amp;mode=light" alt="React-Netflix" width="49%"></picture></a>&nbsp;<a href="https://github.com/rencejke/react-portfolio-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=1&amp;r=react-portfolio-demo&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=1&amp;r=react-portfolio-demo&amp;mode=light" alt="react-portfolio-demo" width="49%"></picture></a>
+</p>
 
-<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjgzcmJ1Y3NqMnByc292NzZsNGlzOGo4NjR0dDFvdmw0Y21oMmIwbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2IudUHdI075HL02Pkk/giphy.gif"  />
+<p>
+  <a href="https://github.com/rencejke/react-ramen"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=2&amp;r=react-ramen&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=2&amp;r=react-ramen&amp;mode=light" alt="react-ramen" width="49%"></picture></a>&nbsp;<a href="https://github.com/rencejke/react-youtube"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=3&amp;r=react-youtube&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rencejke&amp;skin=blueprint-cad&amp;i=3&amp;r=react-youtube&amp;mode=light" alt="react-youtube" width="49%"></picture></a>
+</p>
 
-###
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=rencejke&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=rencejke&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-</div>
+<p>
+  <a href="https://github.com/rencejke"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=rencejke&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=rencejke&amp;skin=blueprint-cad&amp;mode=light" alt="rencejke's contribution space shooter" width="100%"></picture></a>
+</p>
 
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rencejke">GitSkins</a></sub>
